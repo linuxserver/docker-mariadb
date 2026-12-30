@@ -146,14 +146,11 @@ slave_connections_needed_for_purge = 0
 # InnoDB is enabled by default with a 10MB datafile in /var/lib/mysql/.
 # Read the manual for more InnoDB related options. There are many!
 default_storage_engine  = InnoDB
-# you can't just change log file size, requires special procedure
 #innodb_log_file_size   = 50M
 innodb_buffer_pool_size = 256M
 innodb_log_buffer_size  = 8M
-innodb_file_per_table   = 1
 innodb_open_files       = 400
 innodb_io_capacity      = 400
-innodb_flush_method     = O_DIRECT
 #
 # * Security Features
 #
